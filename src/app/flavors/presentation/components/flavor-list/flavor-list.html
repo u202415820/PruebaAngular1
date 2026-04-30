@@ -1,0 +1,7 @@
+<mat-grid-list cols="3" rowHeight="600px" aria-label="Flavors list">
+  @for (flavor of flavors(); track flavor.beanId) {
+    <mat-grid-tile>
+      <app-flavor-item [flavor]="flavor"/>
+    </mat-grid-tile>
+  }
+</mat-grid-list>

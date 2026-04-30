@@ -1,0 +1,13 @@
+<mat-card aria-label="Flavor card">
+  <img mat-card-image
+       [src]="flavor().imageUrl"
+       [alt]="flavor().flavorName"/>
+  <mat-card-header>
+    <mat-card-title>{{ flavor().flavorName }}</mat-card-title>
+  </mat-card-header>
+  <mat-card-content>
+    <p><strong>Description:</strong> {{ flavor().description }}</p>
+    <p><strong>Ingredients:</strong> {{ flavor().ingredients }}</p>
+    <p><strong>Color Group:</strong> {{ flavor().colorGroup }}</p>
+  </mat-card-content>
+</mat-card>

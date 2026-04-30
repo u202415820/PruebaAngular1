@@ -1,0 +1,12 @@
+{
+  "app": {
+    "title": "Jelly Belly Official Flavors"
+  },
+  "flavors": {
+    "title": "All Flavors Information"
+  },
+  "footer": {
+    "copyright": "Copyright © 2025 Jelly Belly Wiki. All rights reserved.",
+    "developed": "Developed by"
+  }
+}
